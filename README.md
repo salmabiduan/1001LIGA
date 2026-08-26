@@ -1,1 +1,1 @@
-# 1001LIGA
+https://sogoslot.cc/
